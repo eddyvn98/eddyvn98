@@ -13,6 +13,7 @@ Before software, I ran an independent coffee shop (2018–2020), worked civil co
 | [**rustfetch**](https://github.com/eddyvn98/rustfetch) | Rust · Tauri v2 · Tokio · MV3 Extension | **5.6 MB binary · ~30 MB idle RAM** (vs ~300 MB Electron). 8 parallel HTTP range streams, .part resume recovery, local HTTP IPC bridge (/add_download), green CI. ([54s Demo](https://youtube.com/shorts/u46MHXwBcuQ)) |
 | [**hyperos-plus**](https://github.com/eddyvn98/hyperos-plus) | Kotlin · Jetpack Compose · DataStore | Privacy-first Redmi K40 Dynamic Island overlay — **zero root, zero Shizuku, zero Accessibility, zero Internet permission**, lifecycle coordinator + device validation reports. |
 | [**mcp-local-first-ai-assistant**](https://github.com/eddyvn98/mcp-local-first-ai-assistant) | TypeScript · MCP · Qdrant · Gemini | Local-first MCP memory server with swappable **Qdrant vector DB** & local JSON backends, semantic search, ripgrep code lookup, and autonomous memory extraction. |
+| [**mimi-architecture**](https://github.com/eddyvn98/mimi-architecture) | Architecture · Safety Spec · Mermaid | Public design spec for **Mimi** (no-root Android AI agent): payment/read-only guardrails, deterministic-first headless editor, and 5 live demos. *(Core source kept private.)* |
 
 ---
 
