@@ -4,13 +4,15 @@ Software & AI developer in **Ho Chi Minh City, Vietnam** (HCMUT '18).
 
 Portfolio, real screenshots, and inline videos: **[thanhtu.vivutrade.io.vn](https://thanhtu.vivutrade.io.vn/)**
 
-Before software, I ran a small coffee shop (2018–2020) and worked as a site engineer at **Phu Bac** (2020–2022: Phu My Port/Bridge repairs & Ba Den Mountain landslide shotcrete), then pivoted through market research & Transformers into building AI apps (2022–2026). Today I build internal AI tools for construction & architecture teams at **ONG&ONG** and make standalone web/Android apps on the side.
+Before software, I ran a small coffee shop (2018–2020) and worked as a site engineer at **Phu Bac** (2020–2022: Phu My Port/Bridge repairs & Ba Den Mountain landslide shotcrete), then pivoted through market research & Transformers into building AI apps (2022–2026). Today I build internal AI tools for construction & architecture teams at **ONG&ONG** and run standalone web/Android apps on the side.
 
 ---
 
-### Try Live in Your Browser (24/7, No Login)
-- **[OpenPOS Offline Demo](https://thanhtu.vivutrade.io.vn/pos/)** — Cafe/retail checkout that keeps saving orders to localStorage when Wi-Fi drops, then auto-syncs back online.
-- **[BuildMate Quick Estimator (Nhà cấp 4 & Nhà phố)](https://thanhtu.vivutrade.io.vn/baogia/)** — Instant house construction budget & 5-stage payment schedule.
+### Live Web Apps
+- **[VivuTrade](https://vivutrade.io.vn/)** — Real-time charting & quantitative analysis workspace.
+- **[OpenPOS (`poswebfree`)](https://poswebfree.vivutrade.io.vn/)** — Offline-first POS PWA for small shops (one-click guest demo right on `/login`).
+- **[Kỹ Sư Hiện Trường](https://kisuhientruong.vivutrade.io.vn/)** — Field-engineering AI & RAG app for construction site teams.
+- **[BuildMate](https://thanhtu.vivutrade.io.vn/buildmate/)** — Townhouse & Level-4 house planning and TCVN/QCVN engineering estimator in the browser.
 
 ---
 
